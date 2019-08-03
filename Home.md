@@ -3,7 +3,7 @@
 This community wiki intends to present a semi-formal presentation of the design of RSK platform in a easy to read format. 
 
 1. [Introduction](Introduction)
-   1. [What is RSK?](WhatIsRSK)
+   1. [What is RSK?](https://github.com/rsksmart/RSKBook/wiki/What-Is-RSK%3F)
    2. [Origins](Origins)
       1. [The Relation Between RSK and RSK Labs](RSKAndRSKLabs)
       2. [The Relation Between RSK and IOV Labs](RSKAndIOVLabs)
