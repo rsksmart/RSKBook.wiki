@@ -7,7 +7,7 @@ This community wiki intends to present a semi-formal presentation of the design 
    2. [Origins](Origins)
       1. [The Relation Between RSK and RSK Labs](RSK-And-RSK-Labs)
       2. [The Relation Between RSK and IOV Labs](RSK-And-IOV-Labs)
-   3. [Smart-Contracts](SmartContracts)
+   3. [Smart-Contracts](Smart-Contracts)
    4. [The Relation between RSK and Bitcoin](RSKandBitcoin)
    5. [The Relation between RSK and Ethereum](RSKandEthereum)
    6. [RSK Consensus](RSKConsensus)
